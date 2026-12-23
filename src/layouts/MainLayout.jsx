@@ -17,7 +17,7 @@ export default function MainLayout() {
   }, [pathname]);
 
   return (
-    <div className="min-h-dvh w-full bg-[#F8F9FB] md:bg-[#E6EAF2] md:py-5 md:px-4 md:flex md:items-center md:justify-center">
+    <div className="min-h-dvh w-full bg-[#F8F9FB] md:bg-[#f0d0d4] md:py-5 md:px-4 md:flex md:items-center md:justify-center">
       <div className="relative w-full md:w-[396px] h-dvh md:h-[min(852px,calc(100dvh-2.5rem))]">
         {/* Subtle device hardware buttons on desktop */}
         <span
